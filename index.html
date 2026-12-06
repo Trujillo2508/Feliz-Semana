@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171326" />
+  <meta name="description" content="Una pequeña carta para mi compañera de viaje." />
+  <title>Feliz semana, amorcito 💌</title>
+  <link rel="icon" href="assets/amorcito.webp" type="image/webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <main class="page-shell">
+    <section class="intro" id="intro" aria-label="Presentación">
+      <div class="intro-copy">
+        <p class="eyebrow">✦ una pequeña bitácora para ti ✦</p>
+        <h1>FELIZ SEMANA<br /><em>AMORCITO</em></h1>
+        <p class="intro-text">
+          Hoy es un sábado menos para poder estar juntitos por la eternidad.
+          Inicia una nueva semana con nuevos retos y nuevas pruebas.
+          Sin embargo, antes de todo eso, quiero decirte lo siguiente.
+        </p>
+
+        <button class="open-letter" id="openLetter" type="button">
+          <span>Abrir mi carta</span>
+          <span class="button-sparkle">✦</span>
+        </button>
+        <p class="hint">Tócala para abrirla y escuchar una canción que me recuerda a nosotros.</p>
+      </div>
+
+      <div class="photo-wrap">
+        <div class="photo-glow" aria-hidden="true"></div>
+        <figure class="photo-card">
+          <div class="photo-frame">
+            <img src="assets/amorcito.webp" alt="Una foto de nosotros juntos" />
+          </div>
+          <figcaption>
+            <span>mi compañera de viaje</span>
+            <span>♡</span>
+          </figcaption>
+        </figure>
+        <div class="tape tape-left" aria-hidden="true"></div>
+        <div class="tape tape-right" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="tiny-footer" aria-label="Mensaje final de portada">
+      <span>Para mi bebitita de luz</span>
+      <span>♡</span>
+      <span>Hecho con amor</span>
+    </section>
+  </main>
+
+  <div class="letter-overlay" id="letterOverlay" aria-hidden="true">
+    <button class="overlay-backdrop" id="closeLetterBackdrop" aria-label="Cerrar carta"></button>
+
+    <article class="letter-window" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+      <button class="close-letter" id="closeLetter" type="button" aria-label="Cerrar carta">×</button>
+
+      <div class="letter-topline">
+        <span>PARA MI AMORCITO</span>
+        <span>✦</span>
+        <span>DE TU MÚSICO FAVORITO</span>
+      </div>
+
+      <div class="letter-paper">
+        <p class="letter-kicker">UNA CARTA PARA TI</p>
+        <h2 id="letterTitle">Mi compañera de viaje</h2>
+        <div class="divider"><span>♡</span></div>
+
+        <div class="letter-content">
+          <p>Si alguien me hubiese dicho al inicio del año que en estos momentos le estaría escribiendo esta carta a la niña más hermosa del universo, probablemente hubiera soltado una carcajada hasta llorar.</p>
+          <p>Sin embargo, hoy agradezco a Dios por la oportunidad de poder llamarte <strong>MI COMPAÑERA DE VIAJE.</strong></p>
+          <p>He disfrutado de estos meses a tu lado y le pido a Dios que sean muchísimo tiempo más; hasta que Él regrese en las nubes de los cielos para irnos tomados de la mano al cielo junto a nuestra familia.</p>
+          <p>Eres la lucecita que alumbra la oscuridad de mi vida, y gracias por estar siempre conmigo, en las buenas y en las malas.</p>
+          <p>Sin embargo, también quiero decirte que, si los planes de Dios son otros, eso no cambiará el gran amor que te tengo. Eres el amor de mi vida y siempre lo serás.</p>
+          <p>Quiero verte feliz, aun si no es a mi lado. Quiero disfrutar cada segundo a tu lado: cada abrazo que me das, cada beso, cada caricia, cada <strong>TE AMO</strong>, porque yo sé que ambos nos amamos de todo corazón.</p>
+          <p>Si Dios me da ese privilegio de estar a tu lado, te prometo que nuestro hogar será nuestro pedacito de cielo. Le cantaremos a nuestros bebés y les enseñaremos el amor tan grande que les tenemos y lo grande que es Dios también.</p>
+          <p>Deseo ver nuestros apellidos juntitos en nuestras lecciones de Escuela Sabática, en nuestro sobrecito de Diezmo y, después, junto a los nombres de nuestros bebitos.</p>
+          <p>Te amo y siempre lo haré.</p>
+
+          <div class="final-message">
+            <div>MI BEBITA DE LUZ</div>
+            <small>Con mucho amor:<br /><strong>Tu músico favorito</strong></small>
+          </div>
+        </div>
+      </div>
+
+      <div class="music-bar" id="musicBar">
+        <div class="music-meta">
+          <div class="mini-cover"><img src="assets/amorcito.webp" alt="" /></div>
+          <div>
+            <p class="now-playing-label">SONANDO PARA TI</p>
+            <p class="song-name">Sigamos El Viaje</p>
+            <p class="artist-name">Dúo Zimrah</p>
+          </div>
+        </div>
+        <div class="music-controls">
+          <button id="playPause" class="play-pause" type="button" aria-label="Pausar canción">❚❚</button>
+          <div class="progress-wrap">
+            <div class="progress-track" id="progressTrack"><div class="progress-fill" id="progressFill"></div></div>
+            <div class="time-row"><span id="currentTime">0:00</span><span id="duration">0:00</span></div>
+          </div>
+        </div>
+        <audio id="audio" preload="metadata" src="assets/sigamos-el-viaje.mp3"></audio>
+      </div>
+    </article>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">La canción está lista para acompañar tu carta ♡</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
