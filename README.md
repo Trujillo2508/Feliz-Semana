@@ -1,15 +1,22 @@
 # Feliz Semana Amorcito 💌
 
-Versión personalizada de la carta digital, basada en el proyecto `digital-love-letter`.
+Carta digital personalizada, pensada primero para celulares y compatible con GitHub Pages.
 
-## Recursos incluidos
-- `assets/amorcito.webp`: fotografía proporcionada para la portada y el reproductor.
-- `assets/sigamos-el-viaje.mp3`: canción proporcionada para reproducirse al abrir la carta.
+## Archivos
 
-## GitHub Pages
-1. Sube todos los archivos del proyecto a tu repositorio.
-2. En GitHub, entra a **Settings → Pages**.
-3. Selecciona **Deploy from a branch** y la rama donde estén los archivos.
-4. Abre la URL que GitHub te entregue.
+Todos los archivos deben permanecer juntos en la raíz del repositorio:
 
-La música se inicia después de la interacción del usuario (al pulsar **Abrir mi carta**) para respetar las restricciones de reproducción automática de los navegadores.
+- `index.html`
+- `style.css`
+- `app.js`
+- `amorcito.webp` (fotografía de portada)
+- `sigamos-el-viaje.mp3` (canción)
+
+## Publicar en GitHub Pages
+
+1. Sube todos los archivos anteriores a la raíz del repositorio y confirma los cambios.
+2. Entra a **Settings → Pages**.
+3. En **Build and deployment**, selecciona **Deploy from a branch**.
+4. Selecciona la rama `main` y la carpeta `/(root)`, luego pulsa **Save**.
+
+La canción se intenta iniciar directamente al tocar **Abrir mi carta**. Si el navegador del teléfono bloquea la reproducción automática, se puede iniciar con el botón de reproducción.
